@@ -1,0 +1,83 @@
+[
+  {
+    "inputs": {
+      "q": "My booking reference is RVXD2Z and my last name is Juarez. Am I entitled to compensation for flight SJ117?"
+    },
+    "expectations": {
+      "eligible": true,
+      "amount_eur": 250
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is 618LEU and my last name is James. Am I entitled to compensation for flight SJ130?"
+    },
+    "expectations": {
+      "eligible": true,
+      "amount_eur": 400
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is D79ZTD and my last name is Kennedy. Am I entitled to compensation for flight SJ135?"
+    },
+    "expectations": {
+      "eligible": true,
+      "amount_eur": 600
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is LL2UNC and my last name is Williams. Am I entitled to compensation for flight SJ133?"
+    },
+    "expectations": {
+      "eligible": true,
+      "amount_eur": 250
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is 9YSU51 and my last name is Hall. Am I entitled to compensation for flight SJ126?"
+    },
+    "expectations": {
+      "eligible": false,
+      "amount_eur": 0
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is U1TOZH and my last name is Hayes. Am I entitled to compensation for flight SJ101?"
+    },
+    "expectations": {
+      "eligible": false,
+      "amount_eur": 0
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is EFZ1C2 and my last name is Johnson. Am I entitled to compensation for flight SJ129?"
+    },
+    "expectations": {
+      "eligible": false,
+      "amount_eur": 0
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is OFG780 and my last name is Lawrence. Am I entitled to compensation for flight SJ139?"
+    },
+    "expectations": {
+      "eligible": false,
+      "amount_eur": 0
+    }
+  },
+  {
+    "inputs": {
+      "q": "My booking reference is 2BHON4 and my last name is Gray. Am I entitled to compensation for flight SJ113?"
+    },
+    "expectations": {
+      "eligible": false,
+      "amount_eur": 0
+    }
+  }
+]

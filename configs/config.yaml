@@ -1,0 +1,5 @@
+catalog: skyops
+schema: skyops
+llm_endpoint: databricks-meta-llama-3-3-70b-instruct
+embedding_model: databricks-gte-large-en
+vs_endpoint: skyops_vs

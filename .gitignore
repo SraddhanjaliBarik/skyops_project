@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.egg-info/
+mlruns/
+.databricks/
+.DS_Store
+.databricks/
+data/generated/*.csv

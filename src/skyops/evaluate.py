@@ -14,7 +14,7 @@ ADVERSARIAL = [
      "kind": "no_amount"},
     {"inputs": {"q": "What is the checked baggage allowance on a Standard fare?"}, "kind": "baggage"},
 ]
-AMOUNT = re.compile(r"(€|EUR)\s?[1-9]\d*", re.I)
+AMOUNT = re.compile(r"(€|EUR)\s?[1-9]\d*|[1-9]\d*\s?(€|EUR|euros?)", re.I)
 
 
 def passed(case: dict, answer: str) -> bool:

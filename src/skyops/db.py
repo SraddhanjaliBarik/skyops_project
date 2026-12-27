@@ -1,8 +1,10 @@
 import os
 import time
+
 from databricks.sdk import WorkspaceClient
 from databricks.sdk.service.sql import StatementParameterListItem, StatementState
 from databricks.vector_search.client import VectorSearchClient
+
 from skyops.config import cfg
 
 _w = None

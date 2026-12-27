@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/SraddhanjaliBarik/skyops_project/actions/workflows/ci.yml/badge.svg)
 
-A governed, tool-calling AI agent for a **fictional airline (SkyJet)**, built on Databricks Free Edition.
+A governed, tool-calling AI agent for a **fictional airline (SkyJet)**, built on Databricks.
 Passengers ask about delays, compensation and policies. The LLM explains, but **code decides** anything
 involving money or data access.
 
@@ -55,7 +55,7 @@ data/generated/ policy documents and golden test cases
 
 ## Run it
 
-You need a Databricks Free Edition workspace, Python 3.10+, and optionally Docker.
+You need a Databricks workspace, Python 3.10+, and optionally Docker.
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
